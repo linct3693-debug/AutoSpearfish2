@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Platforms>x64</Platforms>
+    <!-- 只產生 DLL，不產生獨立執行檔 -->
+    <OutputType>Library</OutputType>
+    <!-- 不複製 Dalamud 執行期依賴（由 Dalamud 本身提供） -->
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Dalamud 打包工具 -->
+    <PackageReference Include="DalamudPackager" Version="12.0.0" />
+    <!-- ECommons：IPC、Svc 工具 -->
+    <PackageReference Include="ECommons" Version="2.2.0.2" PrivateAssets="none" />
+  </ItemGroup>
+
+  <!-- manifest JSON 隨 DLL 輸出 -->
+  <ItemGroup>
+    <None Update="AutoSpearfish.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

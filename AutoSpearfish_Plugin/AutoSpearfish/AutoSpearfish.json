@@ -1,0 +1,21 @@
+{
+  "Author": "YourName",
+  "Name": "AutoSpearfish",
+  "InternalName": "AutoSpearfish",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "自動移動至叉魚採集點，讓您的叉魚作業更輕鬆！",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/YourName/AutoSpearfish",
+  "Tags": [
+    "Gathering",
+    "Fishing",
+    "Spearfishing"
+  ],
+  "DalamudApiLevel": 12,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "自動導航到叉魚點，解放您的雙手",
+  "AcceptsFeedback": true
+}
